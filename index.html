@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SALON SYSTEM</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+           <div class="content">
+                    <div class="head">
+    <h2>Rawaq HairDresser</h2>
+ <p>All Women Needs</p>
+</div>
+    <div class="inputs">
+        <input type="text" id="title" placeholder="service name">
+        <div class="price">
+            <input type="number" onkeyup="getTotal()" id="price" placeholder="price">
+            <input type="number" onkeyup="getTotal()" id="taxes" placeholder="taxes">
+            <input type="number" onkeyup="getTotal()" id="discount" placeholder="discount">
+            <small id="total">1234</small>
+        </div>
+        <input type="number" id="count" placeholder="clients count">
+      <label for="category"> </label>
+      <input type="text" id="category" placeholder="category" list="options">
+      <datalist id="options">
+      <option value="Hair Services"></option>
+      <option value="Nail Services"></option>
+    <option value="Facial Services"></option>
+    <option value="Hair Removal"></option>
+    <option value="MakeUp"></option>
+    <option value="body scrup"></option>
+    </datalist>
+        <button id="creat">Create</button>
+    </div>
+    <div class="outputs">
+  <div class="search-box">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            <input type="text" onkeyup="getsearch(this.value)" placeholder="search" class="search"></div>
+        </div>
+        <table>
+            <tr>
+                <th>id</th>
+                <th>title</th>
+                <th>price</th>
+                <th>taxes</th>
+                <th>discount</th>
+                <th>total</th>
+                <th>category</th>
+                <th>Update</th>
+                <th>Delete</th>
+            </tr>
+            <tbody id="tbody">
+           
+            </tbody>
+        </table>
+        
+    </div>
+    <div class="sections">
+            <section class="form-section">
+<h3>Add Services</h3>
+<input type="text" id="Servicename" placeholder="ServiceName">
+<input type="number" id="serviceprice" placeholder="Price">
+<button onclick="addService()">Add</button>
+<h3>Services</h3>
+<table>
+<thead>
+    <tr>
+        
+        <th>Service Name</th>
+        <th>Price</th>
+    </tr>
+</thead>
+<tbody id="servicestable"></tbody>
+</table>
+        </section>
+        <br>
+        <section class="form-section">
+            <h3>Add Appointment</h3>
+            <input type="text" id="clientname" placeholder="Client Name">
+            <input type="text" id="servicenameapp" placeholder="Service Name">
+            <input type="date"  id="date">
+            <button onclick="addAppointment()">Add Appointment</button>
+            <h3>Appointments</h3>
+            <table>
+            <thead>
+            <tr>
+                <th>Client</th>
+                <th>Service</th>
+                <th>Date</th>
+                
+            </tr>
+            </thead>
+            <tbody id="appointmenttable"></tbody></table>
+
+        </section>
+    </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
